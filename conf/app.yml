@@ -1,0 +1,20 @@
+staging:
+  region: one
+  retries: 3
+  timeout: 30
+  cache: on
+  public: no
+  logs: on
+  workers: 2
+  metrics: on
+  tracing: off
+production:
+  region: one
+  retries: 3
+  timeout: 30
+  cache: on
+  public: no
+  logs: on
+  workers: 2
+  metrics: on
+  tracing: off
