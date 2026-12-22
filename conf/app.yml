@@ -3,7 +3,7 @@ staging:
   retries: 3
   timeout: 30
   cache: on
-  public: no
+  public: yes
   logs: on
   workers: 2
   metrics: on
