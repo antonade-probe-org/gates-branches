@@ -1,1 +1,1 @@
-allow: none
+allow: staff (ctl)
