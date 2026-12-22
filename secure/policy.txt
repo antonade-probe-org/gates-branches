@@ -1,1 +1,1 @@
-allow: everyone (c)
+allow: none
